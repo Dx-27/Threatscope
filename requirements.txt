@@ -1,0 +1,4 @@
+streamlit>=1.22.0
+pefile>=2021.9.3
+pandas>=1.4.0
+fpdf>=1.7.2
